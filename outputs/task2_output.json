@@ -1,0 +1,43 @@
+{
+  "filtered_users": [
+    {
+      "name": "Alice Johnson",
+      "email": "alice.johnson@example.com",
+      "age": 28
+    },
+    {
+      "name": "Bob Smith",
+      "email": "bob.smith@example.com",
+      "age": 35
+    },
+    {
+      "name": "David Wilson",
+      "email": "david.wilson@example.com",
+      "age": 42
+    },
+    {
+      "name": "Eva Martinez",
+      "email": "eva.martinez@example.com",
+      "age": 31
+    },
+    {
+      "name": "Grace Lee",
+      "email": "grace.lee@example.com",
+      "age": 45
+    },
+    {
+      "name": "Henry Taylor",
+      "email": "henry.taylor@example.com",
+      "age": 29
+    },
+    {
+      "name": "Iris Anderson",
+      "email": "iris.anderson@example.com",
+      "age": 38
+    }
+  ],
+  "average_age": 33.43,
+  "total_filtered": 7,
+  "filter_criteria": "age > 25",
+  "processing_timestamp": "2025-11-02T16:20:00Z"
+}

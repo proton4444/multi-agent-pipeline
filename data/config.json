@@ -1,0 +1,39 @@
+{
+  "config_version": "v7",
+  "theme": "DARK",
+  "executor_profile": {
+    "executor": "CODEX",
+    "variant": "HIGH"
+  },
+  "disclaimer_acknowledged": true,
+  "onboarding_acknowledged": true,
+  "github_login_acknowledged": true,
+  "telemetry_acknowledged": true,
+  "notifications": {
+    "sound_enabled": true,
+    "push_enabled": true,
+    "sound_file": "COW_MOOING"
+  },
+  "editor": {
+    "editor_type": "ZED",
+    "custom_command": null,
+    "remote_ssh_host": null,
+    "remote_ssh_user": null
+  },
+  "github": {
+    "pat": null,
+    "oauth_token": null,
+    "username": "proton4444",
+    "primary_email": "knosso@protonmail.ch",
+    "default_pr_base": "main"
+  },
+  "analytics_enabled": true,
+  "workspace_dir": null,
+  "last_app_version": "0.0.114",
+  "show_release_notes": false,
+  "language": "BROWSER",
+  "git_branch_prefix": "vk",
+  "showcases": {
+    "seen_features": ["task-panel-onboarding"]
+  }
+}

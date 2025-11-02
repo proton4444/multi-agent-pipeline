@@ -1,0 +1,27 @@
+{
+  "analysis": {
+    "average_age": 33.43,
+    "age_range": {
+      "min": 28,
+      "max": 45,
+      "spread": 17
+    },
+    "age_distribution": {
+      "20s": 2,
+      "30s": 3,
+      "40s": 2
+    },
+    "total_users_analyzed": 7
+  },
+  "patterns": [
+    "Most users (43%) are in their 30s",
+    "Age range spans 17 years from youngest (28) to oldest (45)",
+    "Even distribution across age groups",
+    "Average age of 33.43 indicates mature user base",
+    "No significant age outliers detected"
+  ],
+  "summary_report": "Statistical analysis of the filtered user dataset reveals a mature user base with an average age of 33.43 years. The population is fairly evenly distributed across the 20s, 30s, and 40s age groups, with the majority (43%) falling in the 30s range. The age range spans 17 years, from 28 to 45, indicating a diverse age demographic without extreme outliers. This distribution suggests the user base appeals to professionals and experienced individuals across a broad age spectrum.",
+  "quality_score": 0.92,
+  "data_completeness": "100%",
+  "analysis_timestamp": "2025-11-02T16:22:00Z"
+}

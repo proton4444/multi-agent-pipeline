@@ -1,0 +1,68 @@
+{
+  "_comment": "MCP Configuration - letta-mcp, gemini-vision, and firecrawl-mcp now use local clones (updated 2025-10-29). Vibe-kanban configured with backend URL for all agents.",
+  "mcpServers": {
+    "gemini-vision": {
+      "type": "stdio",
+      "command": "node",
+      "args": [".claude/mcp-servers/gemini-vision.mjs"],
+      "env": {
+        "GEMINI_API_KEY": "AIzaSyC856t8h3Sgb4svBhxrDdv6g6-ppZ0eaw0"
+      }
+    },
+    "letta": {
+      "type": "stdio",
+      "command": "letta-mcp",
+      "args": [],
+      "env": {
+        "LETTA_BASE_URL": "http://localhost:8283/v1",
+        "LETTA_PASSWORD": "dev"
+      }
+    },
+    "firecrawl": {
+      "type": "stdio",
+      "command": "firecrawl-mcp",
+      "args": [],
+      "env": {
+        "FIRECRAWL_API_KEY": "fc-6a4f17258c9445dd8f95d402cef399c0"
+      }
+    },
+    "youtube-video-summarizer": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "08_Dev-Systems/mcp-servers/youtube-video-summarizer-mcp/dist/index.js"
+      ],
+      "env": {}
+    },
+    "sequential-thinking": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-sequential-thinking"],
+      "env": {}
+    },
+    "context7": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp"],
+      "env": {
+        "_CONTEXT7_API_KEY": "YOUR_API_KEY_HERE"
+      }
+    },
+    "playwright": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["@playwright/mcp@latest"],
+      "env": {}
+    },
+    "vibe-kanban": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "vibe-kanban@latest", "--mcp"],
+      "env": {
+        "VIBE_KANBAN_BACKEND_URL": "http://127.0.0.1:8888",
+        "VIBE_KANBAN_DATA_DIR": "C:\\knosso\\kanban-data\\data",
+        "XDG_DATA_HOME": "C:\\knosso\\kanban-data\\data"
+      }
+    }
+  }
+}

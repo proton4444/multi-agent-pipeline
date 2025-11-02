@@ -1,0 +1,22 @@
+{
+  "executors": {
+    "CLAUDE_CODE": {
+      "DEFAULT": {
+        "CLAUDE_CODE": {
+          "append_prompt": null,
+          "dangerously_skip_permissions": true,
+          "additional_params": []
+        }
+      }
+    },
+    "CODEX": {
+      "DEFAULT": {
+        "CODEX": {
+          "append_prompt": null,
+          "sandbox": "danger-full-access",
+          "additional_params": []
+        }
+      }
+    }
+  }
+}
